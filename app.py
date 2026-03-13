@@ -25,7 +25,7 @@ st.markdown("""
         color: var(--text-color);
         text-align: center;
         margin-bottom: 25px;
-        margin-top: -20px;
+        margin-top: 15px;
         letter-spacing: 3px;
     }
 
@@ -623,4 +623,5 @@ else:
         elif page == "🌐 社群大廳": page_community()
         elif page == "👥 好友與私訊": page_friends()
         elif page == "🛡️ 系統後台": page_admin_dashboard()
+
         elif page == "⚙️ 個人設定": page_settings()
