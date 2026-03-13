@@ -14,14 +14,14 @@ st.set_page_config(page_title="卡牌轉生所", layout="wide", page_icon="🃏"
 # ================= 🎨 UI 優化黑科技 =================
 st.markdown("""
 <style>
-    /* 🌟 引入 Google Fonts 圓黑字型 (Zen Maru Gothic) */
-    @import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@900&display=swap');
+    /* 🌟 引入 繁體中文專屬圓黑字型 (粉圓體 jf-openhuninn) */
+    @import url('https://cdn.jsdelivr.net/npm/jf-openhuninn@1.1/jf-openhuninn.css');
 
     /* 🌟 側邊欄專屬 Logo 設定 */
     .sidebar-logo {
-        font-family: 'Zen Maru Gothic', 'Microsoft JhengHei', sans-serif;
+        font-family: 'jf-openhuninn', 'Microsoft JhengHei', sans-serif;
         font-size: 36px;
-        font-weight: 900;
+        font-weight: bold;
         color: var(--text-color);
         text-align: center;
         margin-bottom: 25px;
@@ -625,4 +625,5 @@ else:
         elif page == "🛡️ 系統後台": page_admin_dashboard()
 
         elif page == "⚙️ 個人設定": page_settings()
+
 
