@@ -9,7 +9,7 @@ from PIL import Image
 # 🌟 匯入我們的後台核心引擎
 import backend_core as backend
 
-st.set_page_config(page_title="卡牌轉生所 V16.1", layout="wide", page_icon="🃏")
+st.set_page_config(page_title="卡牌轉生所", layout="wide", page_icon="🃏")
 
 # ================= 🎨 UI 優化黑科技 =================
 st.markdown("""
@@ -625,3 +625,4 @@ else:
         elif page == "🛡️ 系統後台": page_admin_dashboard()
 
         elif page == "⚙️ 個人設定": page_settings()
+
